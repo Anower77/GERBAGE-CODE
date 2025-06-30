@@ -4,6 +4,8 @@ import subprocess
 import tempfile
 import os
 
+import utils.transport
+import utils.session
 class LiveAssemblyCompilerApp:
     def __init__(self, root):
         self.root = root
